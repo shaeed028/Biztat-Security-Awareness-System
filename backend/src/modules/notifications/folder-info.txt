@@ -1,0 +1,1 @@
+Git tracking placeholder for backend/src/modules/notifications. Remove this file after adding real project files to this folder.

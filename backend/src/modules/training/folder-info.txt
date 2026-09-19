@@ -1,0 +1,1 @@
+Git tracking placeholder for backend/src/modules/training. Remove this file after adding real project files to this folder.

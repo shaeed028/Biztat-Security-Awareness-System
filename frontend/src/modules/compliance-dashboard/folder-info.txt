@@ -1,0 +1,1 @@
+Git tracking placeholder for frontend/src/modules/compliance-dashboard. Remove this file after adding real project files to this folder.

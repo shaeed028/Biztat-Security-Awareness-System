@@ -1,0 +1,1 @@
+Git tracking placeholder for backend/src/modules/quizzes. Remove this file after adding real project files to this folder.

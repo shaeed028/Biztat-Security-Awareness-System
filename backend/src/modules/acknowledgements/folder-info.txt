@@ -1,0 +1,1 @@
+Git tracking placeholder for backend/src/modules/acknowledgements. Remove this file after adding real project files to this folder.
